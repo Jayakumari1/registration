@@ -1,0 +1,19 @@
+<div class="page-title-bar">
+  <h2>LOGIN</h2>
+</div>
+
+<div class="content-wrapper">
+  <div class="info-box">
+    Please enter the case sensitive password from your official invitation.
+  </div>
+  
+  <form (ngSubmit)="login()">
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" [(ngModel)]="password" required>
+    </div>
+    <div class="button-container">
+      <button type="submit" class="btn">Login</button>
+    </div>
+  </form>
+</div>

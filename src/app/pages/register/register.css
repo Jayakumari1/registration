@@ -1,0 +1,98 @@
+.page-title-bar {
+  background-color: #2988b5; 
+  color: white;
+  text-align: center;
+  padding: 12px 20px;
+}
+
+.page-title-bar h2 {
+  margin: 0;
+  color: white;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.content-wrapper {
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #cccccc;
+  max-width: 800px;
+  margin: 30px auto; 
+}
+
+.stepper-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 20px 0 40px 0;
+  padding: 0 5%;
+}
+
+.stepper-container::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background-color: #dedede;
+  z-index: 1;
+}
+
+.step {
+  text-align: center;
+  z-index: 2;
+  background-color: white;
+  padding: 0 10px;
+}
+
+.step-number {
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: 2px;
+  background-color: #aaaaaa; 
+  color: white;
+  font-weight: bold;
+  margin: 0 auto 10px auto;
+}
+
+.step-label {
+  font-size: 0.8em;
+  color: #aaaaaa; 
+}
+
+
+.step.active .step-number {
+  background-color: #1b5875; 
+}
+
+.step.active .step-label {
+  color: #1b5875;
+}
+
+.info-box {
+  border: 1px solid #dddddd;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: block;              
+  margin-left: 80%;
+  text-align: right;           
+  padding: 12px 20px;          
+  box-sizing: border-box;     
+  margin-top: 20px;
+  padding: 10px 30px;
+  border: 1px solid #1b5875;
+  border-radius: 4px;
+  background-color: #2988b5;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}

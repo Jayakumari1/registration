@@ -1,0 +1,52 @@
+
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #dedede;
+  padding-bottom: 15px;
+}
+.step {
+  color: #aaaaaa;
+  font-weight: bold;
+}
+.step span {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #aaaaaa;
+  color: white;
+  margin-right: 8px;
+}
+.step.active {
+  color: #1b5875; 
+}
+.step.active span {
+  background-color: #2988b5;
+}
+
+.step.active .step-number,
+.step.completed .step-number { 
+  background-color: #1b5875; 
+}
+
+.step.active .step-label,
+.step.completed .step-label { 
+  color: #1b5875; 
+}
+
+
+.stepper-container::after {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background-color: #1b5875; 
+  z-index: 1;
+  width: 40%; 
+}

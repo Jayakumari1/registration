@@ -4,67 +4,71 @@
 
 <div class="content-wrapper">
   <div class="stepper-container">
-  <div class="step completed">
-    <div class="step-number">1</div>
-    <div class="step-label">REGISTER</div>
+    <div class="step completed">
+      <div class="step-number">1</div>
+      <div class="step-label">REGISTER</div>
+    </div>
+    <div class="step active">
+      <div class="step-number">2</div>
+      <div class="step-label">SUBMIT INFO</div>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-label">COMPLETE</div>
+    </div>
   </div>
-  <div class="step active">
-    <div class="step-number">2</div>
-    <div class="step-label">SUBMIT INFO</div>
-  </div>
-  <div class="step">
-    <div class="step-number">3</div>
-    <div class="step-label">COMPLETE</div>
-  </div>
-</div>
 
   <div class="info-box">
     Please fill in the following required information.
   </div>
-    
-    <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
-      <div class="form-group">
-        <label for="firstName">First Name: *</label>
-        <input type="text" id="firstName" formControlName="firstName">
-      </div>
 
-      <div class="form-group">
-        <label for="lastName">Last Name: *</label>
-        <input type="text" id="lastName" formControlName="lastName">
-      </div>
+  <form [formGroup]="registrationForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="firstName">First Name: *</label>
+      <input type="text" id="firstName" formControlName="firstName">
+    </div>
 
-      <div class="form-group">
-        <label for="state">State: *</label>
-        <select id="state" formControlName="state">
-          <option value="" disabled>Select State</option>
-          <option value="NJ">New Jersey</option>
-          <option value="NY">New York</option>
-          <option value="PA">Pennsylvania</option>
-          <option value="CT">Connecticut</option>
-        </select>
-      </div>
+    <div class="form-group">
+      <label for="lastName">Last Name: *</label>
+      <input type="text" id="lastName" formControlName="lastName">
+    </div>
 
-      <p>Please provide your email address. <br> All meeting correspondence will be sent via email.</p>
-      
-      <div class="form-group">
-        <label for="email">Email: *</label>
-        <input type="email" id="email" formControlName="email">
-      </div>
-      
-      <div class="form-group">
-        <label for="confirmEmail">Confirm Email: *</label>
-        <input type="email" id="confirmEmail" formControlName="confirmEmail">
-        <div *ngIf="submitted && registrationForm.errors?.['emailMismatch']" class="validation-error">
-          Emails do not match.
-        </div>
-      </div>
-      
-      <div class="form-group-checkbox">
-        <input type="checkbox" id="subscribe" formControlName="subscribe">
-        <label for="subscribe">Subscribe to Newsletter</label>
-      </div>
+    <div class="form-group">
+      <label for="state">State: *</label>
+      <select id="state" formControlName="state">
+        <option value="" disabled>Select State</option>
+        <option value="NJ">New Jersey</option>
+        <option value="NY">New York</option>
+        <option value="PA">Pennsylvania</option>
+        <option value="CT">Connecticut</option>
+      </select>
+    </div>
 
-      <button type="submit" class="btn">Continue</button>
-    </form>
-  
+    <p>Please provide your email address. <br> All meeting correspondence will be sent via email.</p>
+
+    <div class="form-group">
+      <label for="email">Email: *</label>
+      <input type="email" id="email" formControlName="email">
+    </div>
+
+    <div class="form-group">
+      <label for="confirmEmail">Confirm Email: *</label>
+      <input type="email" id="confirmEmail" formControlName="confirmEmail">
+      <div *ngIf="submitted && registrationForm.errors?.['emailMismatch']" class="validation-error">
+        Emails do not match.
+      </div>
+    </div>
+
+    <div class="form-group-checkbox">
+      <input type="checkbox" id="subscribe" formControlName="subscribe">
+      <label for="subscribe">Subscribe to Newsletter</label>
+    </div>
+
+    <button type="submit" class="btn">Continue</button>
+  </form>
+
 </div>
+
+<footer class="simple-footer">
+  © Copyright 2015
+</footer>

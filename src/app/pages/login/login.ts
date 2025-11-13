@@ -19,6 +19,7 @@ export class LoginComponent {
 
   login() {
     if (this.password === this.genericPassword) {
+      sessionStorage.setItem('isLoggedIn', 'true');
       this.router.navigate(['/register']);
     } else {
       alert('Invalid password!');
